@@ -26,10 +26,35 @@
 ## What's new
 
 <!-- latest:start -->
-### v0.3.4 · 2026-10-27
+### v0.4.0 · 2026-12-22
+
+Agent Office is now called **Opisina**, the Filipino word for office. Your room, outfits, pet, music and settings are kept.
+
+- **Windows, with the `-setup.exe`:** the old app stays installed beside the new one, also after an update from inside the app. Uninstall Agent Office after installing Opisina, and leave "Delete the application data" unticked: both apps use the same data folder. If the app started at login, switch that on again in Settings afterwards.
+- **macOS:** if there is an Agent Office in Applications, move it to the Trash.
+- **Linux:** the `.deb` and the `.rpm` take the old app's place.
 
 #### Added
-- Settings now shows which version you're running, with a button to check for an update and install it.
+- Sessions that wait for you come first in the list, the one that has waited longest at the top, each with a button that takes you to it: "Reply in VS Code", "Answer here" or "Open". The rest are grouped under Working and Idle.
+- "1 needs you" beside the count goes to the next waiting session. So does the `N` key.
+- **?** opens "How it works", with all the controls, for the room and for editing it. So does the `?` key.
+- A short introduction the first time you start the app.
+- Settings can switch notifications off, start the app at login, and have the theme follow your system again.
+- The app now looks for a new version once a day while it runs, and tells you once when there is one. With notifications off it does not tell you.
+
+#### Changed
+- A new icon, new colours and a new typeface.
+- Clicking a worker opens their session first, over the full width of the panel. Their clothes are on a second tab, Look.
+- Cards say what a session is doing in plain words, such as "Running a command", always name the tool, and show the folder when two sessions have the same name. Memory use has moved to the opened session.
+- The line of controls no longer lies over the room.
+- The icon in the tray is violet and white, so that orange there only ever means a session is waiting.
+
+#### Fixed
+- Pasting a very large text into a session no longer risks freezing the window.
+- Prompts to Codex that start with `<` are shown in the conversation.
+- Name tags show the mark of the tool that runs the session.
+- The page no longer scrolls while you edit the room.
+- The app could freeze if you opened Settings or used the tray menu just as a check for updates finished.
 
 [See every version in the changelog →](CHANGELOG.md)
 <!-- latest:end -->
